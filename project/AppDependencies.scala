@@ -2,12 +2,12 @@ import sbt.*
 
 object AppDependencies {
 
-  val bootstrapVersion = "10.7.0"
-  val mongoVersion     = "2.14.0"
+  val bootstrapVersion = "10.10.0"
+  val mongoVersion     = "2.15.0"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc.mongo" %% "hmrc-mongo-play-30"                    % mongoVersion,
-    "uk.gov.hmrc"       %% "play-frontend-hmrc-play-30"            % "13.16.0",
+    "uk.gov.hmrc"       %% "play-frontend-hmrc-play-30"            % "13.19.0",
     "uk.gov.hmrc"       %% "play-conditional-form-mapping-play-30" % "3.5.0",
     "uk.gov.hmrc"       %% "bootstrap-frontend-play-30"            % bootstrapVersion,
     "uk.gov.hmrc"       %% "domain-play-30"                        % "11.0.0"
